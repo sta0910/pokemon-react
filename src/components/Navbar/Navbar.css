@@ -1,0 +1,12 @@
+nav {
+    background-color: rgb(230, 167, 238);
+    color: rgb(45, 52, 58);
+    height: 65px;
+    font-weight: 600;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    box-shadow: 6px 6px 29px -14px #ce390c;
+}
